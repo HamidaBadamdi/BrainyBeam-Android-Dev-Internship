@@ -5,52 +5,42 @@
       <config />
     </shared>
     <layouts>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/activity_admin_curriculum.xml">
+        <config>
+          <theme>@style/Theme.CompSciTrail</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/activity_admin_curriculum_details.xml">
+        <config>
+          <theme>@style/Theme.CompSciTrail</theme>
+        </config>
+      </layout>
       <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/activity_admin_dashboard.xml">
         <config>
           <theme>@style/Theme.CompSciTrail</theme>
         </config>
       </layout>
-      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/activity_login.xml">
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/activity_pupil_curriculum.xml">
         <config>
           <theme>@style/Theme.CompSciTrail</theme>
         </config>
       </layout>
-      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/activity_main.xml">
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/activity_pupil_dashboard.xml">
         <config>
           <theme>@style/Theme.CompSciTrail</theme>
         </config>
       </layout>
-      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/activity_password_reset.xml">
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/activity_stage_management.xml">
         <config>
           <theme>@style/Theme.CompSciTrail</theme>
         </config>
       </layout>
-      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/activity_profile.xml">
-        <config>
-          <theme>@style/Theme.CompSciTrail</theme>
-        </config>
-      </layout>
-      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/activity_registration.xml">
-        <config>
-          <theme>@style/Theme.CompSciTrail</theme>
-        </config>
-      </layout>
-      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/activity_splash.xml">
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/activity_subject_management.xml">
         <config>
           <theme>@style/Theme.CompSciTrail</theme>
         </config>
       </layout>
       <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/activity_teacher_dashboard.xml">
-        <config>
-          <theme>@style/Theme.CompSciTrail</theme>
-        </config>
-      </layout>
-      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/activity_user_list.xml">
-        <config>
-          <theme>@style/Theme.CompSciTrail</theme>
-        </config>
-      </layout>
-      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/item_user.xml">
         <config>
           <theme>@style/Theme.CompSciTrail</theme>
         </config>
@@ -61,48 +51,38 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="4e7c56e9-e1e7-43f3-8b04-33cfb6839309" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/build.gradle.kts" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/build.gradle.kts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/proguard-rules.pro" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/proguard-rules.pro" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/androidTest/java/com/hamida/compscitrail/ExampleInstrumentedTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/androidTest/java/com/hamida/compscitrail/ExampleInstrumentedTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/java/com/hamida/compscitrail/AdminDashboardActivity.java" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/java/com/hamida/compscitrail/AdminDashboardActivity.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/java/com/hamida/compscitrail/LoginActivity.java" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/java/com/hamida/compscitrail/LoginActivity.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/java/com/hamida/compscitrail/MainActivity.java" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/java/com/hamida/compscitrail/MainActivity.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/java/com/hamida/compscitrail/PasswordResetActivity.java" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/java/com/hamida/compscitrail/PasswordResetActivity.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/java/com/hamida/compscitrail/ProfileActivity.java" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/java/com/hamida/compscitrail/ProfileActivity.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/java/com/hamida/compscitrail/PupilDashboardActivity.java" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/java/com/hamida/compscitrail/PupilDashboardActivity.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/java/com/hamida/compscitrail/RegistrationActivity.java" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/java/com/hamida/compscitrail/RegistrationActivity.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/java/com/hamida/compscitrail/SplashActivity.java" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/java/com/hamida/compscitrail/SplashActivity.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/java/com/hamida/compscitrail/TeacherDashboardActivity.java" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/java/com/hamida/compscitrail/TeacherDashboardActivity.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/java/com/hamida/compscitrail/UserListActivity.java" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/java/com/hamida/compscitrail/UserListActivity.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/drawable/ic_launcher_background.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/drawable/ic_launcher_background.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/drawable/ic_launcher_foreground.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/drawable/ic_launcher_foreground.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/layout/activity_admin_dashboard.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/layout/activity_admin_dashboard.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/layout/activity_login.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/layout/activity_login.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/layout/activity_main.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/layout/activity_main.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/layout/activity_password_reset.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/layout/activity_password_reset.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/layout/activity_profile.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/layout/activity_profile.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/layout/activity_pupil_dashboard.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/layout/activity_pupil_dashboard.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/layout/activity_registration.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/layout/activity_registration.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/layout/activity_splash.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/layout/activity_splash.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/layout/activity_teacher_dashboard.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/layout/activity_teacher_dashboard.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/layout/activity_user_list.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/layout/activity_user_list.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/values-night/themes.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/values-night/themes.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/values/colors.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/values/colors.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/values/strings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/values/strings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/values/themes.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/values/themes.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/xml/backup_rules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/xml/backup_rules.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/xml/data_extraction_rules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/main/res/xml/data_extraction_rules.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/test/java/com/hamida/compscitrail/ExampleUnitTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/app/src/test/java/com/hamida/compscitrail/ExampleUnitTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/build.gradle.kts" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/build.gradle.kts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/gradle.properties" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/gradle.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/gradle/libs.versions.toml" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/gradle/libs.versions.toml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/gradlew" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/gradlew" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/settings.gradle.kts" beforeDir="false" afterPath="$PROJECT_DIR$/../WEEK-1/CompSciTrail/settings.gradle.kts" afterDir="false" />
+    <list default="true" id="9f39cb67-118e-4539-aeff-a07e3df0483e" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/app/src/main/java/com/hamida/compscitrail/admin/curriculum/AdminCurriculumActivity.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/src/main/java/com/hamida/compscitrail/admin/curriculum/AdminCurriculumDetailsActivity.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/src/main/java/com/hamida/compscitrail/models/RegionModel.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/src/main/java/com/hamida/compscitrail/models/StageModel.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/src/main/java/com/hamida/compscitrail/models/SubjectModel.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/src/main/java/com/hamida/compscitrail/pupil/curriculum/PupilCurriculumActivity.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/src/main/java/com/hamida/compscitrail/services/CurriculumService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/src/main/java/com/hamida/compscitrail/teacher/curriculum/RegionManagementActivity.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/src/main/java/com/hamida/compscitrail/teacher/curriculum/StageManagementActivity.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/src/main/java/com/hamida/compscitrail/teacher/curriculum/SubjectManagementActivity.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/src/main/res/layout/activity_admin_curriculum.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/src/main/res/layout/activity_admin_curriculum_details.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/src/main/res/layout/activity_pupil_curriculum.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/src/main/res/layout/activity_region_management.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/src/main/res/layout/activity_stage_management.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/src/main/res/layout/activity_subject_management.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/9.1.0/checksums/checksums.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.1.0/checksums/checksums.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/9.1.0/fileHashes/fileHashes.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.1.0/fileHashes/fileHashes.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/buildOutputCleanup/buildOutputCleanup.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/buildOutputCleanup/buildOutputCleanup.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/CompSciTrail.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/AndroidManifest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/AndroidManifest.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/hamida/compscitrail/AdminDashboardActivity.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/hamida/compscitrail/AdminDashboardActivity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/hamida/compscitrail/PupilDashboardActivity.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/hamida/compscitrail/PupilDashboardActivity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/hamida/compscitrail/TeacherDashboardActivity.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/hamida/compscitrail/TeacherDashboardActivity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/res/layout/activity_pupil_dashboard.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/res/layout/activity_pupil_dashboard.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/res/layout/activity_teacher_dashboard.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/res/layout/activity_teacher_dashboard.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/res/values/strings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/res/values/strings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/reports/problems/problems-report.html" beforeDir="false" afterPath="$PROJECT_DIR$/build/reports/problems/problems-report.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -118,22 +98,9 @@
       <ProjectState />
     </projectState>
   </component>
-  <component name="ExternalProjectsManager">
-    <system id="GRADLE">
-      <state>
-        <projects_view>
-          <tree_state>
-            <expand />
-            <select />
-          </tree_state>
-        </projects_view>
-      </state>
-    </system>
-  </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="layoutResourceFile" />
         <option value="Class" />
       </list>
     </option>
@@ -143,9 +110,9 @@
   </component>
   <component name="GradleScriptDefinitionsStorage" workingDir="$PROJECT_DIR$" gradleHome="C:\Users\hanif\.gradle\wrapper\dists\gradle-9.1.0-bin\9agqghryom9wkf8r80qlhnts3\gradle-9.1.0" javaHome="C:\Program Files\Android\Android Studio\jbr" gradleVersion="9.1.0" />
   <component name="ProjectColorInfo">{
-  &quot;associatedIndex&quot;: 8
+  &quot;associatedIndex&quot;: 1
 }</component>
-  <component name="ProjectId" id="3NvKOCK8yYz7ZlKghoeeojS7mX6" />
+  <component name="ProjectId" id="3OK7sGRkBOlhT97MpdyCCDOPmEN" />
   <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="2" id="Add" />
   </component>
@@ -158,31 +125,24 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
-    "Android App.app.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.cidr.known.project.marker": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.readMode.enableVisualFormatting": "true",
-    "android.gradle.sync.needed": "true",
     "cf.first.check.clang-format": "false",
     "cidr.known.project.marker": "true",
     "dart.analysis.tool.window.visible": "false",
-    "git-widget-placeholder": "week-02-curriculum-administration",
+    "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/hamida/Marwadi_University/MCA/SEM_4/BrainyBeam-Internship/Weekly-Tasks/CompSciTrail",
     "show.migrate.to.gradle.popup": "false"
   }
 }]]></component>
   <component name="RecentsManager">
-    <key name="CopyFile.RECENT_KEYS">
-      <recent name="C:\hamida\Marwadi_University\MCA\SEM_4\BrainyBeam-Internship\Android_Tasks\CompSciTrail\app" />
-    </key>
-    <key name="android.template.-179201407">
-      <recent name="com.hamida.compscitrail" />
-    </key>
-    <key name="android.template.-493771916">
-      <recent name="com.hamida.compscitrail" />
+    <key name="android.template.-1514751246">
+      <recent name="com.hamida.compscitrail.admin.curriculum" />
+      <recent name="com.hamida.compscitrail.pupil.curriculum" />
+      <recent name="com.hamida.compscitrail.teacher.curriculum" />
     </key>
   </component>
   <component name="RunManager">
@@ -261,11 +221,11 @@
   </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="4e7c56e9-e1e7-43f3-8b04-33cfb6839309" name="Changes" comment="" />
-      <created>1798122066959</created>
+      <changelist id="9f39cb67-118e-4539-aeff-a07e3df0483e" name="Changes" comment="" />
+      <created>1798880609502</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1798122066959</updated>
+      <updated>1798880609502</updated>
     </task>
     <servers />
   </component>
@@ -274,12 +234,12 @@
       <map>
         <entry key="com.hamida.compscitrail">
           <value>
-            <CheckInfo lastCheckTimestamp="1798213877644" />
+            <CheckInfo lastCheckTimestamp="1798881210501" />
           </value>
         </entry>
         <entry key="com.hamida.compscitrail.test">
           <value>
-            <CheckInfo lastCheckTimestamp="1798213877646" />
+            <CheckInfo lastCheckTimestamp="1798881210505" />
           </value>
         </entry>
       </map>

@@ -1,6 +1,7 @@
 
 package com.hamida.compscitrail;
 
+import android.app.AlertDialog;
 import android.content.Intent;
 import android.os.Bundle;
 import android.widget.Button;
@@ -9,11 +10,13 @@ import android.widget.Toast;
 import androidx.appcompat.app.AppCompatActivity;
 
 import com.google.firebase.auth.FirebaseAuth;
+import com.hamida.compscitrail.admin.curriculum.AdminCurriculumActivity;
 
 public class AdminDashboardActivity extends AppCompatActivity {
 
     Button btnViewUsers, btnSearchUsers;
     Button btnManageAccounts, btnAdminLogout;
+    Button btnAdminCurriculum;
 
     FirebaseAuth auth;
 
@@ -28,25 +31,27 @@ public class AdminDashboardActivity extends AppCompatActivity {
         btnSearchUsers = findViewById(R.id.btnSearchUsers);
         btnManageAccounts = findViewById(R.id.btnManageAccounts);
         btnAdminLogout = findViewById(R.id.btnAdminLogout);
+        btnAdminCurriculum = findViewById(R.id.btnAdminCurriculum);
 
+        // View All Users
         btnViewUsers.setOnClickListener(v -> {
             Intent intent = new Intent(
                     AdminDashboardActivity.this,
                     UserListActivity.class
             );
-
             startActivity(intent);
         });
 
+        // Search Users
         btnSearchUsers.setOnClickListener(v -> {
             Intent intent = new Intent(
                     AdminDashboardActivity.this,
                     UserListActivity.class
             );
-
             startActivity(intent);
         });
 
+        // Manage Account Status
         btnManageAccounts.setOnClickListener(v -> {
             Toast.makeText(
                     this,
@@ -55,17 +60,26 @@ public class AdminDashboardActivity extends AppCompatActivity {
             ).show();
         });
 
+        // Curriculum Management
+        btnAdminCurriculum.setOnClickListener(v -> {
+            Intent intent = new Intent(
+                    AdminDashboardActivity.this,
+                    AdminCurriculumActivity.class
+            );
+            startActivity(intent);
+        });
+
+        // Logout
         btnAdminLogout.setOnClickListener(v -> showLogoutDialog());
     }
 
     private void showLogoutDialog() {
 
-        new android.app.AlertDialog.Builder(this)
+        new AlertDialog.Builder(this)
                 .setTitle("Logout")
                 .setMessage("Are you sure you want to logout?")
                 .setPositiveButton("Logout", (dialog, which) -> {
 
-                    // Firebase sign-out
                     auth.signOut();
 
                     Toast.makeText(
@@ -74,7 +88,6 @@ public class AdminDashboardActivity extends AppCompatActivity {
                             Toast.LENGTH_SHORT
                     ).show();
 
-                    // Navigate to Login and clear dashboard history
                     Intent intent = new Intent(
                             AdminDashboardActivity.this,
                             LoginActivity.class

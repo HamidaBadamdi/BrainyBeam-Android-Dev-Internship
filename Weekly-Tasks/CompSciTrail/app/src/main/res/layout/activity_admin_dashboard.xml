@@ -60,6 +60,16 @@
             android:textAllCaps="false"
             android:layout_marginTop="12dp"/>
 
+
+        <Button
+            android:id="@+id/btnAdminCurriculum"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Manage Curriculum"
+            android:textAllCaps="false"
+            android:layout_marginTop="12dp"/>
+
+
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"

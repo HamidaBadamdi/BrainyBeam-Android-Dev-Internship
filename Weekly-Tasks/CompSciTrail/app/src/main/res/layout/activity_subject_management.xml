@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F7F8FC"
+    android:padding="20dp">
+
+    <!-- Header -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Subject Management"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#243B64"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Create and organize subjects within curriculum stages."
+        android:textSize="14sp"
+        android:textColor="#77839A"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Add Subject Heading -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add New Subject"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#243B64"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Region Dropdown -->
+    <Spinner
+        android:id="@+id/spinnerSubjectRegions"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:backgroundTint="#5267DF"/>
+
+    <!-- Stage Dropdown -->
+    <Spinner
+        android:id="@+id/spinnerSubjectStages"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="#5267DF"/>
+
+    <!-- Subject Name -->
+    <EditText
+        android:id="@+id/etSubjectName"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:hint="Enter subject name"
+        android:singleLine="true"
+        android:inputType="textCapWords"
+        android:padding="12dp"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="#5267DF"/>
+
+    <!-- Subject Description -->
+    <EditText
+        android:id="@+id/etSubjectDescription"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:hint="Enter subject description"
+        android:gravity="top"
+        android:inputType="textCapSentences|textMultiLine"
+        android:padding="12dp"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="#5267DF"/>
+
+    <!-- Add Subject Button -->
+    <Button
+        android:id="@+id/btnAddSubject"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Add Subject"
+        android:textAllCaps="false"
+        android:textSize="16sp"
+        android:layout_marginTop="16dp"/>
+
+    <!-- Available Subjects -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Available Subjects"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#243B64"
+        android:layout_marginTop="28dp"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Loading -->
+    <ProgressBar
+        android:id="@+id/progressBarSubjects"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:visibility="gone"/>
+
+    <!-- Empty State -->
+    <TextView
+        android:id="@+id/tvEmptySubjects"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Select a stage to view subjects."
+        android:textSize="14sp"
+        android:textColor="#77839A"
+        android:gravity="center"
+        android:padding="20dp"/>
+
+    <!-- Subject List -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvSubjects"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingBottom="8dp"/>
+
+</LinearLayout>

@@ -9,11 +9,14 @@ import android.widget.Toast;
 import androidx.appcompat.app.AppCompatActivity;
 
 import com.google.firebase.auth.FirebaseAuth;
+import com.hamida.compscitrail.pupil.curriculum.PupilCurriculumActivity;
 
 public class PupilDashboardActivity extends AppCompatActivity {
 
     Button btnMyCourses, btnMyProgress;
     Button btnPupilProfile, btnPupilLogout;
+
+    private Button btnPupilCurriculum;
 
     FirebaseAuth auth;
 
@@ -23,6 +26,17 @@ public class PupilDashboardActivity extends AppCompatActivity {
         setContentView(R.layout.activity_pupil_dashboard);
 
         auth = FirebaseAuth.getInstance();
+
+        btnPupilCurriculum = findViewById(R.id.btnPupilCurriculum);
+
+        btnPupilCurriculum.setOnClickListener(v -> {
+            Intent intent = new Intent(
+                    PupilDashboardActivity.this,
+                    PupilCurriculumActivity.class
+            );
+
+            startActivity(intent);
+        });
 
         btnMyCourses = findViewById(R.id.btnMyCourses);
         btnMyProgress = findViewById(R.id.btnMyProgress);

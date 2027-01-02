@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F7F8FA"
+    android:padding="20dp">
+
+    <!-- Screen Heading -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Region Management"
+        android:textColor="#172B4D"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Create and manage curriculum regions."
+        android:textColor="#667085"
+        android:textSize="14sp"
+        android:layout_marginTop="5dp"
+        android:layout_marginBottom="22dp" />
+
+    <!-- Add Region Form -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add New Region"
+        android:textColor="#172B4D"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp" />
+
+    <EditText
+        android:id="@+id/etRegionName"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:hint="Enter region name"
+        android:singleLine="true"
+        android:inputType="textCapWords"
+        android:padding="12dp"
+        android:backgroundTint="#5267DF" />
+
+    <EditText
+        android:id="@+id/etRegionDescription"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:hint="Enter region description"
+        android:gravity="top"
+        android:inputType="textCapSentences|textMultiLine"
+        android:padding="12dp"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="#5267DF" />
+
+    <Button
+        android:id="@+id/btnAddRegion"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Add Region"
+        android:textAllCaps="false"
+        android:textSize="16sp"
+        android:layout_marginTop="16dp" />
+
+    <!-- Region List Heading -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Available Regions"
+        android:textColor="#172B4D"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginTop="28dp"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Loading Indicator -->
+    <ProgressBar
+        android:id="@+id/progressBarRegions"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:visibility="gone" />
+
+    <!-- Empty State -->
+    <TextView
+        android:id="@+id/tvEmptyRegions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="No regions available yet."
+        android:textColor="#667085"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:padding="20dp"
+        android:visibility="visible" />
+
+    <!-- Region List -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvRegions"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingBottom="8dp" />
+
+</LinearLayout>

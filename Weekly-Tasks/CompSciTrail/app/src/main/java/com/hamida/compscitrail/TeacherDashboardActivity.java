@@ -1,6 +1,7 @@
 
 package com.hamida.compscitrail;
 
+import android.app.AlertDialog;
 import android.content.Intent;
 import android.os.Bundle;
 import android.widget.Button;
@@ -9,6 +10,9 @@ import android.widget.Toast;
 import androidx.appcompat.app.AppCompatActivity;
 
 import com.google.firebase.auth.FirebaseAuth;
+import com.hamida.compscitrail.teacher.curriculum.RegionManagementActivity;
+import com.hamida.compscitrail.teacher.curriculum.StageManagementActivity;
+import com.hamida.compscitrail.teacher.curriculum.SubjectManagementActivity;
 
 public class TeacherDashboardActivity extends AppCompatActivity {
 
@@ -24,16 +28,54 @@ public class TeacherDashboardActivity extends AppCompatActivity {
 
         auth = FirebaseAuth.getInstance();
 
+        // Region Management
+        Button btnRegionManagement =
+                findViewById(R.id.btnRegionManagement);
+
+        btnRegionManagement.setOnClickListener(v -> {
+            Intent intent = new Intent(
+                    TeacherDashboardActivity.this,
+                    RegionManagementActivity.class
+            );
+            startActivity(intent);
+        });
+
+        // Stage Management
+        Button btnStageManagement =
+                findViewById(R.id.btnStageManagement);
+
+        btnStageManagement.setOnClickListener(v -> {
+            Intent intent = new Intent(
+                    TeacherDashboardActivity.this,
+                    StageManagementActivity.class
+            );
+            startActivity(intent);
+        });
+
+        // Subject Management
+        Button btnSubjectManagement =
+                findViewById(R.id.btnSubjectManagement);
+
+        btnSubjectManagement.setOnClickListener(v -> {
+            Intent intent = new Intent(
+                    TeacherDashboardActivity.this,
+                    SubjectManagementActivity.class
+            );
+            startActivity(intent);
+        });
+
+        // Existing dashboard buttons
         btnMyProfile = findViewById(R.id.btnMyProfile);
         btnMyPupils = findViewById(R.id.btnMyPupils);
         btnLearningContent = findViewById(R.id.btnLearningContent);
         btnLogout = findViewById(R.id.btnLogout);
 
         btnMyProfile.setOnClickListener(v -> {
-            startActivity(new Intent(
+            Intent intent = new Intent(
                     TeacherDashboardActivity.this,
                     ProfileActivity.class
-            ));
+            );
+            startActivity(intent);
         });
 
         btnMyPupils.setOnClickListener(v -> {
@@ -57,12 +99,11 @@ public class TeacherDashboardActivity extends AppCompatActivity {
 
     private void showLogoutDialog() {
 
-        new android.app.AlertDialog.Builder(this)
+        new AlertDialog.Builder(this)
                 .setTitle("Logout")
                 .setMessage("Are you sure you want to logout?")
                 .setPositiveButton("Logout", (dialog, which) -> {
 
-                    // Sign out from Firebase
                     auth.signOut();
 
                     Toast.makeText(
@@ -71,7 +112,6 @@ public class TeacherDashboardActivity extends AppCompatActivity {
                             Toast.LENGTH_SHORT
                     ).show();
 
-                    // Navigate to Login and clear dashboard history
                     Intent intent = new Intent(
                             TeacherDashboardActivity.this,
                             LoginActivity.class

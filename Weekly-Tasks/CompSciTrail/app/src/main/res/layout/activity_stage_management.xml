@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F7F8FC"
+    android:padding="20dp">
+
+    <!-- Header -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Stage Management"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#243B64"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Organize curriculum stages under regions."
+        android:textSize="14sp"
+        android:textColor="#77839A"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Add Stage -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add New Stage"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#243B64"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Region Selection -->
+    <Spinner
+        android:id="@+id/spinnerRegions"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:backgroundTint="#5267DF"/>
+
+    <!-- Stage Name -->
+    <EditText
+        android:id="@+id/etStageName"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:hint="Enter stage name"
+        android:singleLine="true"
+        android:inputType="textCapWords"
+        android:padding="12dp"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="#5267DF"/>
+
+    <!-- Description -->
+    <EditText
+        android:id="@+id/etStageDescription"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:hint="Enter stage description"
+        android:gravity="top"
+        android:inputType="textCapSentences|textMultiLine"
+        android:padding="12dp"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="#5267DF"/>
+
+    <!-- Add Button -->
+    <Button
+        android:id="@+id/btnAddStage"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Add Stage"
+        android:textAllCaps="false"
+        android:textSize="16sp"
+        android:layout_marginTop="16dp"/>
+
+    <!-- Stage List -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Available Stages"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#243B64"
+        android:layout_marginTop="28dp"
+        android:layout_marginBottom="12dp"/>
+
+    <ProgressBar
+        android:id="@+id/progressBarStages"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:visibility="gone"/>
+
+    <TextView
+        android:id="@+id/tvEmptyStages"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="No stages available yet."
+        android:textSize="14sp"
+        android:textColor="#77839A"
+        android:gravity="center"
+        android:padding="20dp"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvStages"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingBottom="8dp"/>
+
+</LinearLayout>

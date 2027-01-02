@@ -12,6 +12,24 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.CompSciTrail">
         <activity
+            android:name=".admin.curriculum.AdminCurriculumDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".pupil.curriculum.PupilCurriculumActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.curriculum.AdminCurriculumActivity"
+            android:exported="false" />
+        <activity
+            android:name=".teacher.curriculum.SubjectManagementActivity"
+            android:exported="false" />
+        <activity
+            android:name=".teacher.curriculum.StageManagementActivity"
+            android:exported="false" />
+        <activity
+            android:name=".teacher.curriculum.RegionManagementActivity"
+            android:exported="false" />
+        <activity
             android:name=".UserListActivity"
             android:exported="false" />
         <activity

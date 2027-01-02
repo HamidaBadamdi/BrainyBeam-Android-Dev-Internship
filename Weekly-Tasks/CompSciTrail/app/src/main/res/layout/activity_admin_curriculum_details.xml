@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F8FC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Curriculum Details"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="#243B64"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Subject Name"
+            android:textStyle="bold"
+            android:textColor="#243B64"/>
+
+        <TextView
+            android:id="@+id/tvAdminDetailSubjectName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Subject name"
+            android:textSize="17sp"
+            android:textColor="#77839A"
+            android:padding="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Description"
+            android:textStyle="bold"
+            android:textColor="#243B64"/>
+
+        <TextView
+            android:id="@+id/tvAdminDetailDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Subject description"
+            android:textSize="15sp"
+            android:textColor="#77839A"
+            android:padding="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Region ID"
+            android:textStyle="bold"
+            android:textColor="#243B64"/>
+
+        <TextView
+            android:id="@+id/tvAdminDetailRegion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Region"
+            android:textColor="#77839A"
+            android:padding="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Stage ID"
+            android:textStyle="bold"
+            android:textColor="#243B64"/>
+
+        <TextView
+            android:id="@+id/tvAdminDetailStage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Stage"
+            android:textColor="#77839A"
+            android:padding="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Publication Status"
+            android:textStyle="bold"
+            android:textColor="#243B64"/>
+
+        <TextView
+            android:id="@+id/tvAdminDetailStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Status"
+            android:textStyle="bold"
+            android:textColor="#243B64"
+            android:padding="12dp"/>
+
+        <Button
+            android:id="@+id/btnCloseCurriculumDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Close"
+            android:textAllCaps="false"
+            android:layout_marginTop="20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

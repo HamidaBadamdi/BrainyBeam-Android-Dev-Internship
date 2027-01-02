@@ -10,6 +10,7 @@
         android:orientation="vertical"
         android:padding="20dp">
 
+        <!-- Dashboard Header -->
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -28,6 +29,7 @@
             android:layout_marginTop="8dp"
             android:layout_marginBottom="24dp"/>
 
+        <!-- Learning Space -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -60,6 +62,41 @@
             android:textAllCaps="false"
             android:layout_marginTop="12dp"/>
 
+        <!-- Curriculum Administration -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Curriculum Administration"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#243B64"
+            android:layout_marginTop="28dp"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnRegionManagement"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Manage Regions"
+            android:textAllCaps="false"/>
+
+        <Button
+            android:id="@+id/btnStageManagement"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Manage Stages"
+            android:textAllCaps="false"
+            android:layout_marginTop="12dp"/>
+
+        <Button
+            android:id="@+id/btnSubjectManagement"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Manage Subjects"
+            android:textAllCaps="false"
+            android:layout_marginTop="12dp"/>
+
+        <!-- Recent Activity -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -80,13 +117,15 @@
             android:gravity="center"
             android:background="#EDEFF5"/>
 
+        <!-- Logout -->
         <Button
             android:id="@+id/btnLogout"
             android:layout_width="match_parent"
             android:layout_height="55dp"
             android:text="Logout"
             android:textAllCaps="false"
-            android:layout_marginTop="28dp"/>
+            android:layout_marginTop="28dp"
+            android:layout_marginBottom="20dp"/>
 
     </LinearLayout>
 
