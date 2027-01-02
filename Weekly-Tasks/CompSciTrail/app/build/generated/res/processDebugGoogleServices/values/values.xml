@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">870801334820</string>
+    <string name="google_api_key" translatable="false">AIzaSyAMXJd64FrNUXvZIh2Xw1f3S0TE_POtWL0</string>
+    <string name="google_app_id" translatable="false">1:870801334820:android:5e971e0826cef31d4faeb1</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAMXJd64FrNUXvZIh2Xw1f3S0TE_POtWL0</string>
+    <string name="google_storage_bucket" translatable="false">compscitrail.firebasestorage.app</string>
+    <string name="project_id" translatable="false">compscitrail</string>
+</resources>
